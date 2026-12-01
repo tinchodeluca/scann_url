@@ -1,5 +1,5 @@
 {
-  "last_update": "2026-11-30T18:07:36.140632",
+  "last_update": "2026-12-01T13:52:46.464202",
   "products": [
     {
       "name": "WD 4TB",
@@ -7,7 +7,7 @@
       "current_price": null,
       "target_price": 85.0,
       "alert": false,
-      "last_checked": "2026-11-30T18:07:36.140563"
+      "last_checked": "2026-12-01T13:52:46.464135"
     }
   ],
   "alerts_count": 0,
