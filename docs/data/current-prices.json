@@ -1,13 +1,13 @@
 {
-  "last_update": "2026-12-26T21:18:07.022925",
+  "last_update": "2026-12-27T03:57:32.214977",
   "products": [
     {
       "name": "WD 4TB",
       "url": "https://www.amazon.com/dp/B0BDXSK2K7",
-      "current_price": 308.0,
+      "current_price": 194.0,
       "target_price": 85.0,
       "alert": false,
-      "last_checked": "2026-12-26T21:18:07.022877"
+      "last_checked": "2026-12-27T03:57:32.214933"
     }
   ],
   "alerts_count": 0,
